@@ -1,0 +1,362 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1143" viewBox="0 0 1000 1143">
+  <style>
+    text {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      white-space: pre;
+    }
+    
+            .line-0 {
+                font-size: 24px;
+                fill: #58a6ff;
+                font-weight: bold;
+                clip-path: inset(0 100% 0 0);
+                animation: type_0 0.26s steps(43, end) 0.00s forwards;
+            }
+            @keyframes type_0 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-1 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_1 0.59s steps(98, end) 0.56s forwards;
+            }
+            @keyframes type_1 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-2 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_2 0.59s steps(98, end) 1.15s forwards;
+            }
+            @keyframes type_2 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-3 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_3 0.08s steps(11, end) 1.73s forwards;
+            }
+            @keyframes type_3 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-4 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_4 0.59s steps(99, end) 2.11s forwards;
+            }
+            @keyframes type_4 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-5 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_5 0.56s steps(94, end) 2.71s forwards;
+            }
+            @keyframes type_5 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-6 {
+                font-size: 19px;
+                fill: #79c0ff;
+                font-weight: bold;
+                clip-path: inset(0 100% 0 0);
+                animation: type_6 0.19s steps(32, end) 3.57s forwards;
+            }
+            @keyframes type_6 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-7 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_7 0.64s steps(106, end) 4.06s forwards;
+            }
+            @keyframes type_7 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-8 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_8 0.26s steps(43, end) 4.70s forwards;
+            }
+            @keyframes type_8 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-9 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_9 0.58s steps(96, end) 5.26s forwards;
+            }
+            @keyframes type_9 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-10 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_10 0.25s steps(42, end) 5.83s forwards;
+            }
+            @keyframes type_10 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-11 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_11 0.55s steps(91, end) 6.39s forwards;
+            }
+            @keyframes type_11 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-12 {
+                font-size: 19px;
+                fill: #79c0ff;
+                font-weight: bold;
+                clip-path: inset(0 100% 0 0);
+                animation: type_12 0.18s steps(30, end) 7.23s forwards;
+            }
+            @keyframes type_12 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-13 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_13 0.62s steps(103, end) 7.71s forwards;
+            }
+            @keyframes type_13 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-14 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_14 0.55s steps(91, end) 8.33s forwards;
+            }
+            @keyframes type_14 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-15 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_15 0.64s steps(106, end) 9.18s forwards;
+            }
+            @keyframes type_15 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-16 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_16 0.29s steps(49, end) 9.81s forwards;
+            }
+            @keyframes type_16 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-17 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_17 0.58s steps(96, end) 10.41s forwards;
+            }
+            @keyframes type_17 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-18 {
+                font-size: 19px;
+                fill: #79c0ff;
+                font-weight: bold;
+                clip-path: inset(0 100% 0 0);
+                animation: type_18 0.28s steps(47, end) 11.28s forwards;
+            }
+            @keyframes type_18 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-19 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_19 0.55s steps(92, end) 11.86s forwards;
+            }
+            @keyframes type_19 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-20 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_20 0.53s steps(88, end) 12.42s forwards;
+            }
+            @keyframes type_20 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-21 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_21 0.65s steps(108, end) 13.24s forwards;
+            }
+            @keyframes type_21 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-22 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_22 0.28s steps(47, end) 13.89s forwards;
+            }
+            @keyframes type_22 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-23 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_23 0.62s steps(104, end) 14.47s forwards;
+            }
+            @keyframes type_23 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-24 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_24 0.43s steps(71, end) 15.10s forwards;
+            }
+            @keyframes type_24 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-25 {
+                font-size: 19px;
+                fill: #79c0ff;
+                font-weight: bold;
+                clip-path: inset(0 100% 0 0);
+                animation: type_25 0.21s steps(35, end) 15.82s forwards;
+            }
+            @keyframes type_25 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-26 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_26 0.59s steps(99, end) 16.33s forwards;
+            }
+            @keyframes type_26 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-27 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_27 0.25s steps(41, end) 16.93s forwards;
+            }
+            @keyframes type_27 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-28 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_28 0.61s steps(101, end) 17.47s forwards;
+            }
+            @keyframes type_28 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-29 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_29 0.35s steps(58, end) 18.08s forwards;
+            }
+            @keyframes type_29 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-30 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_30 0.65s steps(108, end) 18.73s forwards;
+            }
+            @keyframes type_30 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+            .line-31 {
+                font-size: 15px;
+                fill: #c9d1d9;
+                font-weight: normal;
+                clip-path: inset(0 100% 0 0);
+                animation: type_31 0.23s steps(38, end) 19.38s forwards;
+            }
+            @keyframes type_31 {
+                to { clip-path: inset(0 0 0 0); }
+            }
+            
+  </style>
+  <text x="0" y="35" class="line-0">Mathematician, R&amp;D Engineer &amp; ML Researcher</text><text x="0" y="87" class="line-1">Engineer with a strong background in radio engineering and applied mathematics, backed by hands-on</text><text x="0" y="111" class="line-2">experience in quantitative analysis (Quant), low-level programming (C/C++), and end-to-end product</text><text x="0" y="135" class="line-3">management.</text><text x="0" y="171" class="line-4">Transitioning from EdTech entrepreneurship into Deep Learning and Neural Networks to apply rigorous</text><text x="0" y="195" class="line-5">mathematical modeling and systems engineering to building, training, and optimizing AI models.</text><text x="0" y="249" class="line-6">🛠 Technical &amp; Mathematical Stack</text><text x="0" y="289" class="line-7">• Mathematics &amp; Physics: Linear Algebra, Calculus, Probability Theory, Mathematical Statistics, Stochastic</text><text x="0" y="313" class="line-8">Processes, Differential Equations, Physics.</text><text x="0" y="349" class="line-9">• Programming Languages: Python (data analysis, numerical methods, ML stack), C/C++ (performance</text><text x="0" y="373" class="line-10">optimization, hardware-level programming).</text><text x="0" y="409" class="line-11">• Engineering &amp; Hardware: Digital Signal Processing (DSP), RF &amp; transceiver systems design.</text><text x="0" y="463" class="line-12">💻 Engineering &amp; R&amp;D Experience</text><text x="0" y="503" class="line-13">• Quantitative Analysis &amp; Algorithmic Trading (2020–2021): Derivatives market research and options data</text><text x="0" y="527" class="line-14">analysis. Built an algorithmic system based on the Black-Scholes model (32% annual return).</text><text x="0" y="563" class="line-15">• Hardware &amp; Embedded R&amp;D (2015–2017): Designed, engineered, and prototyped a custom RF transceiver module</text><text x="0" y="587" class="line-16">for Unmanned Aerial Vehicles (UAVs) from scratch.</text><text x="0" y="623" class="line-17">• Academic Foundation: Three honors degrees (Summa Cum Laude) in Radio Engineering and Pedagogy.</text><text x="0" y="677" class="line-18">🚀 Product &amp; Entrepreneurial Background (EdTech)</text><text x="0" y="717" class="line-19">• Founder &amp; Product Marketing Manager (2023–2026): Built and scaled a full-cycle educational</text><text x="0" y="741" class="line-20">startup—spanning curriculum R&amp;D, content production, GTM strategy, and funnel analytics.</text><text x="0" y="777" class="line-21">• Key Metrics: Grew revenue by 60% (2024–2025), automated 4 end-to-end sales funnels, and authored 7 applied</text><text x="0" y="801" class="line-22">courses in Math, Statistics, Python, and C/C++.</text><text x="0" y="837" class="line-23">• Teaching Expertise (17 Years): Proprietary cognitive-linguistic methodology for deconstructing complex</text><text x="0" y="861" class="line-24">abstractions; mentored 800+ students (300+ 1-on-1, 500+ on Stepik.org).</text><text x="0" y="915" class="line-25">🎯 Focus Areas in AI &amp; Deep Learning</text><text x="0" y="955" class="line-26">1. Neural Network Architectures &amp; Optimization: Mathematical foundations of Deep Learning, training</text><text x="0" y="979" class="line-27">dynamics, and low-level model deployment.</text><text x="0" y="1015" class="line-28">2. Brain-Computer Interfaces &amp; Cybernetics (BCI): Neural signal processing and cybernetic integration</text><text x="0" y="1039" class="line-29">between artificial neural networks and biological systems.</text><text x="0" y="1075" class="line-30">3. AI Education &amp; DevRel: Systematizing Deep Learning knowledge and creating hands-on engineering courses on</text><text x="0" y="1099" class="line-31">building neural networks from scratch.</text>
+</svg>
