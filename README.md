@@ -1,46 +1,25 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&vCenter=true&width=820&lines=%40grandadvance+%E2%80%94+Mathematician+%26+R%26D+Engineer;Deep+Learning+%26+Neural+Networks+Researcher;Quant+Modeling+%7C+Python+%7C+C%2FC%2B%2B+%7C+DSP)](https://github.com/grandadvance)
-
-Engineer with a strong background in radio engineering and applied mathematics, backed by hands-on experience in quantitative analysis (Quant), low-level programming (`C/C++`), and end-to-end product management. Transitioning from EdTech entrepreneurship into **Deep Learning and Neural Networks** to apply rigorous mathematical modeling and systems engineering to building, training, and optimizing AI models.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=500&color=58A6FF&multiline=true&repeat=false&width=920&height=65&lines=Mathematician%2C%20R%26D%20Engineer%20%26%20ML%20Researcher;Deep%20Learning%20%26%20Neural%20Networks%20%7C%20Quant%20%7C%20Python%20%7C%20C%2FC%2B%2B%20%7C%20DSP)
 
 ---
 
-## 🛠 Technical & Mathematical Stack
-
-* **Mathematics & Physics:** Linear Algebra, Calculus, Probability Theory, Mathematical Statistics, Stochastic Processes, Differential Equations, Physics.
-* **Programming Languages:** `Python` (data analysis, numerical methods, ML stack), `C/C++` (performance optimization, hardware-level programming).
-* **Engineering & Hardware:** Digital Signal Processing (DSP), RF & transceiver systems design.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=500&color=C9D1D9&multiline=true&repeat=false&width=920&height=110&lines=Engineer%20with%20a%20strong%20background%20in%20radio%20engineering%20and%20applied%20mathematics%2C;backed%20by%20hands-on%20experience%20in%20quantitative%20analysis%20%28Quant%29%2C;low-level%20programming%20%28C%2FC%2B%2B%29%2C%20and%20end-to-end%20product%20management.;Transitioning%20from%20EdTech%20entrepreneurship%20into%20Deep%20Learning%20%26%20Neural%20Networks.)
 
 ---
 
-## 💻 Engineering & R&D Experience
-
-* **Quantitative Analysis & Algorithmic Trading (2020–2021):** Conducted derivatives market research and options data analysis. Designed and implemented an algorithmic pricing and trading system based on the stochastic **Black-Scholes model**, achieving a **32% annual return**.
-* **Hardware & Embedded R&D (2015–2017):** Designed, engineered, and prototyped a custom RF transceiver module for Unmanned Aerial Vehicles (UAVs) from the ground up.
-* **Academic Foundation:** Three honors degrees (Summa Cum Laude) in Radio Engineering and Pedagogy.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=500&color=79C0FF&multiline=true&repeat=false&width=920&height=110&lines=%F0%9F%9B%A0%20Technical%20%26%20Mathematical%20Stack;%E2%80%A2%20Math%20%26%20Physics%3A%20Linear%20Algebra%2C%20Calculus%2C%20Probability%2C%20Statistics%2C%20Stochastic%20Processes.;%E2%80%A2%20Languages%3A%20Python%20%28data%20analysis%2C%20numerical%20methods%2C%20ML%29%2C%20C%2FC%2B%2B%20%28low-level%20optimization%29.;%E2%80%A2%20Engineering%20%26%20Hardware%3A%20Digital%20Signal%20Processing%20%28DSP%29%2C%20RF%20%26%20transceiver%20systems.)
 
 ---
 
-## 🚀 Product & Entrepreneurial Background (EdTech)
-
-* **Founder & Product Marketing Manager (2023–2026):** Built and scaled a full-cycle educational startup—spanning curriculum R&D, content production, go-to-market strategy, and funnel analytics.
-* **Key Metrics & Impact:**
-  * Grew company revenue by **60%** across 2024–2025.
-  * Architected and automated 4 end-to-end acquisition and sales funnels.
-  * Authored **7 applied courses** in Advanced Mathematics, Statistics, `Python`, and `C/C++` tailored for software developers and data analysts.
-* **Teaching & Mentorship Expertise (17 Years):** Developed a proprietary cognitive-linguistic methodology for deconstructing complex mathematical and algorithmic abstractions. Mentored **800+ students** (300+ 1-on-1, 500+ via Stepik.org).
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=500&color=C9D1D9&multiline=true&repeat=false&width=920&height=110&lines=%F0%9F%92%BB%20Engineering%20%26%20R%26D%20Experience;%E2%80%A2%20Quant%20%26%20Algo%20Trading%20%282020%E2%80%932021%29%3A%20Options%20analysis%20%26%20Black-Scholes%20model%20%2832%25%20annual%20return%29.;%E2%80%A2%20Hardware%20%26%20Embedded%20R%26D%20%282015%E2%80%932017%29%3A%20Designed%20%26%20prototyped%20custom%20RF%20transceiver%20for%20UAVs.;%E2%80%A2%20Academic%20Foundation%3A%20Three%20honors%20degrees%20%28Summa%20Cum%20Laude%29%20in%20Radio%20Engineering%20%26%20Pedagogy.)
 
 ---
 
-## 🎯 Focus Areas in AI & Deep Learning
-
-Stepped back from startup operations to focus full-time on R&D at the intersection of mathematics, neural networks, and bioengineering:
-
-1. **Neural Network Architectures & Optimization:** Deep interest in the mathematical foundations of Deep Learning, training dynamics, optimization algorithms, and deploying models onto low-level stacks.
-2. **Brain-Computer Interfaces & Cybernetics (BCI):** Exploring neural signal processing and cybernetic integration between artificial neural networks and biological systems (human/animal).
-3. **AI Education & DevRel:** Systematizing Deep Learning knowledge and building hands-on engineering courses on designing and training neural networks from scratch.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=500&color=79C0FF&multiline=true&repeat=false&width=920&height=110&lines=%F0%9F%9A%80%20Product%20%26%20Entrepreneurial%20Background%20%28EdTech%29;%E2%80%A2%20Founder%20%26%20PMM%20%282023%E2%80%932026%29%3A%20Scaled%20full-cycle%20EdTech%20startup%20%28%2B60%25%20revenue%20in%202024%E2%80%932025%29.;%E2%80%A2%20Impact%3A%20Automated%204%20sales%20funnels%3B%20authored%207%20courses%20in%20Math%2C%20Python%20%26%20C%2FC%2B%2B.;%E2%80%A2%20Teaching%20%2817%20Years%29%3A%20Cognitive-linguistic%20methodology%3B%20800%2B%20students%20%28300%2B%201-on-1%2C%20500%2B%20Stepik%29.)
 
 ---
 
-## 📫 Connect & Code
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=500&color=C9D1D9&multiline=true&repeat=false&width=920&height=110&lines=%F0%9F%8E%AF%20Focus%20Areas%20in%20AI%20%26%20Deep%20Learning;1.%20Neural%20Network%20Architectures%3A%20Mathematical%20foundations%2C%20optimization%20%26%20low-level%20deployment.;2.%20Brain-Computer%20Interfaces%20%28BCI%29%3A%20Neural%20signal%20processing%20%26%20cybernetic%20bio-integration.;3.%20AI%20Education%20%26%20DevRel%3A%20Hands-on%20engineering%20courses%20on%20building%20neural%20networks%20from%20scratch.)
 
-* **GitHub:** [https://github.com/grandadvance](https://github.com/grandadvance)
+---
+
+📫 **GitHub:** [https://github.com/grandadvance](https://github.com/grandadvance)
