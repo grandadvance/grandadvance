@@ -1,4 +1,4 @@
-# @grandadvance — Mathematician, R&D Engineer & ML Researcher
+# Mathematician, R&D Engineer & ML Researcher
 
 Engineer with a strong background in radio engineering and applied mathematics, backed by hands-on experience in quantitative analysis (Quant), low-level programming (`C/C++`), and end-to-end product management. Transitioning from EdTech entrepreneurship into **Deep Learning and Neural Networks** to apply rigorous mathematical modeling and systems engineering to building, training, and optimizing AI models.
 
