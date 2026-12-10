@@ -1,6 +1,6 @@
-### Hi there 👋
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+
+[![### Hi there 👋](https://demolab.com)](https://git.io)
 
 
 <!--
