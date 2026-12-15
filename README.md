@@ -23,20 +23,24 @@
 ![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20working%20prototype%29%3A%20designed%20an%20RF%20transceiver%20module%20for%20unmanned%20aerial%20vehicles%20%28UAVs%29%20from)<br>
 ![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20scratch.)<br>
 ![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Hands-on%20experience%20in%20digital%20signal%20processing%20%28DSP%29%20and%20low-level%20programming%20%28C%2FC%2B%2B%29.)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=26&lines=EdTech%20Product%20Manager%20%26%20Lead%20Author%20%282023%20%E2%80%94%202026%29)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Built%20and%20scaled%20a%20full-cycle%20educational%20R%26D%20project%20at%20the%20intersection%20of%20programming%2C)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20higher%20mathematics%2C%20and%20AI.)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Key%20metrics%20and%20achievements%3A)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20%E2%80%A2%20increased%20project%20revenue%20by%2060%25%20in%202024%E2%80%932025%20through%20product%20analytics%20and%20metric)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20optimization.)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20%E2%80%A2%20built%20and%20automated%204%20end-to-end%20product%20funnels.)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20%E2%80%A2%20authored%207%20applied%20courses%20on%20mathematics%2C%20statistics%2C%20Python%2C%20and%20LLM%20workflows%20for)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20developers%20and%20data%20analysts.)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=26&lines=Mathematics%20%26%20Programming%20Educator%20%2F%20Methodologist%20%2817%20Years%20of%20Experience%29)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Developed%20a%20cognitive-linguistic%20methodology%20for%20decomposing%20complex%20mathematical%20and)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20algorithmic%20abstractions.)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Taught%20800%2B%20students%20%28300%2B%20one-on-one%20and%20500%2B%20on%20the%20Stepik%20platform%29%2C%20helping%20engineers%20and)<br>
+![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20students%20bridge%20gaps%20in%20higher%20mathematics%20and%20algorithms.)<br>
 
-#### EdTech Product Manager & Lead Author (2023 — 2026)
-* Built and scaled a full-cycle educational R&D project at the intersection of programming, higher mathematics, and AI: [AI & DS Symbiosis](https://brainsburg.university).
-* Key metrics and achievements:
-  * increased project revenue by 60% in 2024–2025 through product analytics and metric optimization.
-  * built and automated 4 end-to-end product funnels.
-  * authored 7 applied courses on mathematics, statistics, Python, and LLM workflows for developers and data analysts ([author profile on Stepik](https://stepik.org/users/726219133/teach)).
-
-#### Mathematics & Programming Educator / Methodologist (17 Years of Experience)
-* Developed a cognitive-linguistic methodology for decomposing complex mathematical and algorithmic abstractions.
-* Taught 800+ students (300+ one-on-one and 500+ on the Stepik platform), helping engineers and students bridge gaps in higher mathematics and algorithms.
 
 ### Open Source & Materials
 * GitHub profile and ML/DS pet projects: [https://github.com/grandadvance](https://github.com/grandadvance)
 * Mathematical breakdown of neural networks (Backprop Derivation): [NielsenNeuralNetExplanation](https://github.com/grandadvance/NielsenNeuralNetExplanation)
-* Landing page for one of my courses (Python + Math + AI): [Brainsburg](https://brainsburg.university)
+* Landing page for one of my courses (Python + Math + AI): [Brainsburg Landing Page](https://brainsburg.university)
 * Courses on mathematics and data analysis: [Stepik](https://stepik.org/users/726219133/teach)
