@@ -1,30 +1,19 @@
-ML / DL Engineer & Researcher | Applied Mathematician | Python / C Developer
-
-Engineer and researcher with a strong foundation in applied mathematics, radio engineering, and quantitative analysis. Focused on neural network architectures, mathematical optimization, and building algorithms from scratch (without "black boxes"). Seeking opportunities in R&D, Deep Learning, signal processing, and high-load ML systems.
-
-### Mathematical & Engineering Focus (ML / DL)
-* Neural networks from scratch: deep understanding of gradient descent mathematics, matrix calculus, and the backpropagation algorithm.
-  * Example: [detailed algebraic and matrix derivation of BP1–BP4 equations](https://github.com/grandadvance/NielsenNeuralNetExplanation) transitioning from scalar form to vectorized computations in Python.
-* Mathematical background: linear algebra, calculus, probability theory, mathematical statistics, stochastic processes, optimization methods, and numerical methods.
-* Tech stack: Python (NumPy, SciPy, data analysis, numerical modeling), C/C++ (low-level optimization, embedded), Git, JSON, SQL, Prompt Engineering (designing system instructions and skills for LLMs).
-
-### Engineering, Quant & R&D Experience
-
-#### Quantitative Researcher & Algo Developer (2020 — 2021)
-* Conducted derivatives market research and financial time-series analysis.
-* Designed and implemented an algorithmic options pricing and automated trading system based on the stochastic Black–Scholes model.
-* Result: the algorithm achieved a verified 32% annualized return.
-
-#### Hardware & Embedded R&D Engineer (2015 — 2017)
-* Executed the full hardware development lifecycle (from circuit design and calculations to a working prototype): designed an RF transceiver module for unmanned aerial vehicles (UAVs) from scratch.
-* Hands-on experience in digital signal processing (DSP) and low-level programming (C/C++).
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=1650&pause=300&color=FF5E18&multiline=true&repeat=false&width=900&height=68&lines=ML%20%2F%20DL%20Engineer%20%26%20Researcher%20%7C%20Applied%20Mathematician%20%7C%20Python%20%2F%20C;Developer)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2375&pause=300&color=FFFFFF&multiline=true&repeat=false&width=900&height=96&lines=Engineer%20and%20researcher%20with%20a%20strong%20foundation%20in%20applied%20mathematics%2C%20radio%20engineering%2C%20and;quantitative%20analysis.%20Focused%20on%20neural%20network%20architectures%2C%20mathematical%20optimization%2C%20and;building%20algorithms%20from%20scratch%20%28without%20%22black%20boxes%22%29.%20Seeking%20opportunities%20in%20R%26D%2C%20Deep;Learning%2C%20signal%20processing%2C%20and%20high-load%20ML%20systems.)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1200&pause=300&color=FF5E18&multiline=true&repeat=false&width=900&height=36&lines=Mathematical%20%26%20Engineering%20Focus%20%28ML%20%2F%20DL%29)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2400&pause=300&color=FFFFFF&multiline=true&repeat=false&width=900&height=162&lines=%E2%80%A2%20Neural%20networks%20from%20scratch%3A%20deep%20understanding%20of%20gradient%20descent%20mathematics%2C%20matrix;%20%20calculus%2C%20and%20the%20backpropagation%20algorithm.;%E2%80%A2%20Mathematical%20background%3A%20linear%20algebra%2C%20calculus%2C%20probability%20theory%2C%20mathematical;%20%20statistics%2C%20stochastic%20processes%2C%20optimization%20methods%2C%20and%20numerical%20methods.;%E2%80%A2%20Tech%20stack%3A%20Python%20%28NumPy%2C%20SciPy%2C%20data%20analysis%2C%20numerical%20modeling%29%2C%20C%2FC%2B%2B%20%28low-level;%20%20optimization%2C%20embedded%29%2C%20Git%2C%20JSON%2C%20SQL%2C%20Prompt%20Engineering%20%28designing%20system%20instructions%20and;%20%20skills%20for%20LLMs%29.)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1200&pause=300&color=FF5E18&multiline=true&repeat=false&width=900&height=36&lines=Engineering%2C%20Quant%20%26%20R%26D%20Experience)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1350&pause=300&color=FF5E18&multiline=true&repeat=false&width=900&height=34&lines=Quantitative%20Researcher%20%26%20Algo%20Developer%20%282020%20%E2%80%94%202021%29)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2375&pause=300&color=FFFFFF&multiline=true&repeat=false&width=900&height=96&lines=%E2%80%A2%20Conducted%20derivatives%20market%20research%20and%20financial%20time-series%20analysis.;%E2%80%A2%20Designed%20and%20implemented%20an%20algorithmic%20options%20pricing%20and%20automated%20trading%20system%20based%20on;%20%20the%20stochastic%20Black%E2%80%93Scholes%20model.;%E2%80%A2%20Result%3A%20the%20algorithm%20achieved%20a%20verified%2032%25%20annualized%20return.)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=1200&pause=300&color=FF5E18&multiline=true&repeat=false&width=900&height=34&lines=Hardware%20%26%20Embedded%20R%26D%20Engineer%20%282015%20%E2%80%94%202017%29)<br>
+![block](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2400&pause=300&color=FFFFFF&multiline=true&repeat=false&width=900&height=96&lines=%E2%80%A2%20Executed%20the%20full%20hardware%20development%20lifecycle%20%28from%20circuit%20design%20and%20calculations%20to%20a;%20%20working%20prototype%29%3A%20designed%20an%20RF%20transceiver%20module%20for%20unmanned%20aerial%20vehicles%20%28UAVs%29%20from;%20%20scratch.;%E2%80%A2%20Hands-on%20experience%20in%20digital%20signal%20processing%20%28DSP%29%20and%20low-level%20programming%20%28C%2FC%2B%2B%29.)<br>
 
 #### EdTech Product Manager & Lead Author (2023 — 2026)
 * Built and scaled a full-cycle educational R&D project at the intersection of programming, higher mathematics, and AI: [AI & DS Symbiosis](https://brainsburg.university).
 * Key metrics and achievements:
   * increased project revenue by 60% in 2024–2025 through product analytics and metric optimization.
   * built and automated 4 end-to-end product funnels.
-  * authored 7 applied courses on mathematics, statistics, Python, and LLM workflows for developers and data analysts ([author profile on Stepik](https://stepik.org)).
+  * authored 7 applied courses on mathematics, statistics, Python, and LLM workflows for developers and data analysts ([author profile on Stepik](https://stepik.org/users/726219133/teach)).
 
 #### Mathematics & Programming Educator / Methodologist (17 Years of Experience)
 * Developed a cognitive-linguistic methodology for decomposing complex mathematical and algorithmic abstractions.
