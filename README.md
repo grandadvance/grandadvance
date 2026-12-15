@@ -38,7 +38,6 @@
 ![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Taught%20800%2B%20students%20%28300%2B%20one-on-one%20and%20500%2B%20on%20the%20Stepik%20platform%29%2C%20helping%20engineers%20and)<br>
 ![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20students%20bridge%20gaps%20in%20higher%20mathematics%20and%20algorithms.)<br>
 
-
 ### Open Source & Materials
 * GitHub profile and ML/DS pet projects: [https://github.com/grandadvance](https://github.com/grandadvance)
 * Mathematical breakdown of neural networks (Backprop Derivation): [NielsenNeuralNetExplanation](https://github.com/grandadvance/NielsenNeuralNetExplanation)
