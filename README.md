@@ -1,4 +1,8 @@
-![Profile Info](profile.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="profile-mobile.svg">
+  <img src="profile-desktop.svg" alt="Profile Info">
+</picture>
+
 
 ### Open Source & Materials
 * GitHub profile and ML/DS pet projects: [https://github.com/grandadvance](https://github.com/grandadvance)
