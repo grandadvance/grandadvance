@@ -1,42 +1,215 @@
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=30&lines=ML%20%2F%20DL%20Engineer%20%26%20Researcher%20%7C%20Applied%20Mathematician%20%7C%20Python%20%2F%20C)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=30&lines=Developer)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=Engineer%20and%20researcher%20with%20a%20strong%20foundation%20in%20applied%20mathematics%2C%20radio%20engineering%2C%20and)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=quantitative%20analysis.%20Focused%20on%20neural%20network%20architectures%2C%20mathematical%20optimization%2C%20and)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=building%20algorithms%20from%20scratch%20%28without%20%22black%20boxes%22%29.%20Seeking%20opportunities%20in%20R%26D%2C%20Deep)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=Learning%2C%20signal%20processing%2C%20and%20high-load%20ML%20systems.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=28&lines=Mathematical%20%26%20Engineering%20Focus%20%28ML%20%2F%20DL%29)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Neural%20networks%20from%20scratch%3A%20deep%20understanding%20of%20gradient%20descent%20mathematics%2C%20matrix)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20calculus%2C%20and%20the%20backpropagation%20algorithm.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Mathematical%20background%3A%20linear%20algebra%2C%20calculus%2C%20probability%20theory%2C%20mathematical)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20statistics%2C%20stochastic%20processes%2C%20optimization%20methods%2C%20and%20numerical%20methods.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Tech%20stack%3A%20Python%20%28NumPy%2C%20SciPy%2C%20data%20analysis%2C%20numerical%20modeling%29%2C%20C%2FC%2B%2B%20%28low-level)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20optimization%2C%20embedded%29%2C%20Git%2C%20JSON%2C%20SQL%2C%20Prompt%20Engineering%20%28designing%20system%20instructions%20and)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20skills%20for%20LLMs%29.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=28&lines=Engineering%2C%20Quant%20%26%20R%26D%20Experience)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=26&lines=Quantitative%20Researcher%20%26%20Algo%20Developer%20%282020%20%E2%80%94%202021%29)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Conducted%20derivatives%20market%20research%20and%20financial%20time-series%20analysis.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Designed%20and%20implemented%20an%20algorithmic%20options%20pricing%20and%20automated%20trading%20system%20based%20on)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20the%20stochastic%20Black%E2%80%93Scholes%20model.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Result%3A%20the%20algorithm%20achieved%20a%20verified%2032%25%20annualized%20return.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=26&lines=Hardware%20%26%20Embedded%20R%26D%20Engineer%20%282015%20%E2%80%94%202017%29)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Executed%20the%20full%20hardware%20development%20lifecycle%20%28from%20circuit%20design%20and%20calculations%20to%20a)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20working%20prototype%29%3A%20designed%20an%20RF%20transceiver%20module%20for%20unmanned%20aerial%20vehicles%20%28UAVs%29%20from)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20scratch.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Hands-on%20experience%20in%20digital%20signal%20processing%20%28DSP%29%20and%20low-level%20programming%20%28C%2FC%2B%2B%29.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=26&lines=EdTech%20Product%20Manager%20%26%20Lead%20Author%20%282023%20%E2%80%94%202026%29)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Built%20and%20scaled%20a%20full-cycle%20educational%20R%26D%20project%20at%20the%20intersection%20of%20programming%2C)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20higher%20mathematics%2C%20and%20AI.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Key%20metrics%20and%20achievements%3A)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20%E2%80%A2%20increased%20project%20revenue%20by%2060%25%20in%202024%E2%80%932025%20through%20product%20analytics%20and%20metric)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20optimization.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20%E2%80%A2%20built%20and%20automated%204%20end-to-end%20product%20funnels.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20%E2%80%A2%20authored%207%20applied%20courses%20on%20mathematics%2C%20statistics%2C%20Python%2C%20and%20LLM%20workflows%20for)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20developers%20and%20data%20analysts.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=0&color=FF5E18&multiline=false&repeat=false&width=900&height=26&lines=Mathematics%20%26%20Programming%20Educator%20%2F%20Methodologist%20%2817%20Years%20of%20Experience%29)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Developed%20a%20cognitive-linguistic%20methodology%20for%20decomposing%20complex%20mathematical%20and)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20algorithmic%20abstractions.)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%E2%80%A2%20Taught%20800%2B%20students%20%28300%2B%20one-on-one%20and%20500%2B%20on%20the%20Stepik%20platform%29%2C%20helping%20engineers%20and)<br>
-![line](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=0&color=FFFFFF&multiline=false&repeat=false&width=900&height=22&lines=%20%20students%20bridge%20gaps%20in%20higher%20mathematics%20and%20algorithms.)<br>
+<svg xmlns="http://w3.org" width="100%" viewBox="0 0 620 1555">
+  <style>
+    text {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      white-space: pre;
+    }
+    @media (prefers-color-scheme: light) {
+      text { fill: #1f2328 !important; }
+    }
+  </style>
+  
+  <text x="0" y="35" font-size="24px" fill="#58a6ff" font-weight="bold" opacity="0">
+    Mathematician, R&amp;D Engineer &amp; ML
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.00s" fill="freeze" />
+  </text>
+  <text x="0" y="67" font-size="24px" fill="#58a6ff" font-weight="bold" opacity="0">
+    Researcher
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.15s" fill="freeze" />
+  </text>
+  <text x="0" y="115" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Engineer with a strong background in radio engineering and
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.60s" fill="freeze" />
+  </text>
+  <text x="0" y="139" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    applied mathematics, backed by hands-on experience in
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.75s" fill="freeze" />
+  </text>
+  <text x="0" y="163" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    quantitative analysis (Quant), low-level programming (C/C++),
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.90s" fill="freeze" />
+  </text>
+  <text x="0" y="187" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    and end-to-end product management.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.05s" fill="freeze" />
+  </text>
+  <text x="0" y="223" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Transitioning from EdTech entrepreneurship into Deep Learning
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.50s" fill="freeze" />
+  </text>
+  <text x="0" y="247" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    and Neural Networks to apply rigorous mathematical modeling
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.65s" fill="freeze" />
+  </text>
+  <text x="0" y="271" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    and systems engineering to building, training, and optimizing
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.80s" fill="freeze" />
+  </text>
+  <text x="0" y="295" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    AI models.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.95s" fill="freeze" />
+  </text>
+  <text x="0" y="347" font-size="19px" fill="#79c0ff" font-weight="bold" opacity="0">
+    🛠 Technical &amp; Mathematical Stack
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.40s" fill="freeze" />
+  </text>
+  <text x="0" y="383" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Mathematics &amp; Physics: Linear Algebra, Calculus, Probability
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.85s" fill="freeze" />
+  </text>
+  <text x="0" y="407" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Theory, Mathematical Statistics, Stochastic Processes,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.00s" fill="freeze" />
+  </text>
+  <text x="0" y="431" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Differential Equations, Physics.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.15s" fill="freeze" />
+  </text>
+  <text x="0" y="467" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Programming Languages: Python (data analysis, numerical
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.60s" fill="freeze" />
+  </text>
+  <text x="0" y="491" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    methods, ML stack), C/C++ (performance optimization,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.75s" fill="freeze" />
+  </text>
+  <text x="0" y="515" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    hardware-level programming).
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.90s" fill="freeze" />
+  </text>
+  <text x="0" y="551" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Engineering &amp; Hardware: Digital Signal Processing (DSP), RF
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.35s" fill="freeze" />
+  </text>
+  <text x="0" y="575" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    &amp; transceiver systems design.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.50s" fill="freeze" />
+  </text>
+  <text x="0" y="627" font-size="19px" fill="#79c0ff" font-weight="bold" opacity="0">
+    💻 Engineering &amp; R&amp;D Experience
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.95s" fill="freeze" />
+  </text>
+  <text x="0" y="663" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Quantitative Analysis &amp; Algorithmic Trading (2020–2021):
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.40s" fill="freeze" />
+  </text>
+  <text x="0" y="687" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Derivatives market research and options data analysis. Built
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.55s" fill="freeze" />
+  </text>
+  <text x="0" y="711" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    an algorithmic system based on the Black-Scholes model (32%
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.70s" fill="freeze" />
+  </text>
+  <text x="0" y="735" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    annual return).
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.85s" fill="freeze" />
+  </text>
+  <text x="0" y="771" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Hardware &amp; Embedded R&amp;D (2015–2017): Designed, engineered,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.30s" fill="freeze" />
+  </text>
+  <text x="0" y="795" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    and prototyped a custom RF transceiver module for Unmanned
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.45s" fill="freeze" />
+  </text>
+  <text x="0" y="819" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Aerial Vehicles (UAVs) from scratch.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.60s" fill="freeze" />
+  </text>
+  <text x="0" y="855" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Academic Foundation: Three honors degrees (Summa Cum Laude)
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.05s" fill="freeze" />
+  </text>
+  <text x="0" y="879" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    in Radio Engineering and Pedagogy.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.20s" fill="freeze" />
+  </text>
+  <text x="0" y="931" font-size="19px" fill="#79c0ff" font-weight="bold" opacity="0">
+    🚀 Product &amp; Entrepreneurial Background (EdTech)
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.65s" fill="freeze" />
+  </text>
+  <text x="0" y="967" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Founder &amp; Product Marketing Manager (2023–2026): Built and
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="8.10s" fill="freeze" />
+  </text>
+  <text x="0" y="991" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    scaled a full-cycle educational startup—spanning curriculum
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="8.25s" fill="freeze" />
+  </text>
+  <text x="0" y="1015" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    R&amp;D, content production, GTM strategy, and funnel analytics.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="8.40s" fill="freeze" />
+  </text>
+  <text x="0" y="1051" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Key Metrics: Grew revenue by 60% (2024–2025), automated 4
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="8.85s" fill="freeze" />
+  </text>
+  <text x="0" y="1075" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    end-to-end sales funnels, and authored 7 applied courses in
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.00s" fill="freeze" />
+  </text>
+  <text x="0" y="1099" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Math, Statistics, Python, and C/C++.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.15s" fill="freeze" />
+  </text>
+  <text x="0" y="1135" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Teaching Expertise (17 Years): Proprietary
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.60s" fill="freeze" />
+  </text>
+  <text x="0" y="1159" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    cognitive-linguistic methodology for deconstructing complex
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.75s" fill="freeze" />
+  </text>
+  <text x="0" y="1183" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    abstractions; mentored 800+ students (300+ 1-on-1, 500+ on
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.90s" fill="freeze" />
+  </text>
+  <text x="0" y="1207" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Stepik.org).
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.05s" fill="freeze" />
+  </text>
+  <text x="0" y="1259" font-size="19px" fill="#79c0ff" font-weight="bold" opacity="0">
+    🎯 Focus Areas in AI &amp; Deep Learning
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.50s" fill="freeze" />
+  </text>
+  <text x="0" y="1295" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    1. Neural Network Architectures &amp; Optimization: Mathematical
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.95s" fill="freeze" />
+  </text>
+  <text x="0" y="1319" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    foundations of Deep Learning, training dynamics, and low-level
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.10s" fill="freeze" />
+  </text>
+  <text x="0" y="1343" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    model deployment.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.25s" fill="freeze" />
+  </text>
+  <text x="0" y="1379" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    2. Brain-Computer Interfaces &amp; Cybernetics (BCI): Neural
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.70s" fill="freeze" />
+  </text>
+  <text x="0" y="1403" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    signal processing and cybernetic integration between
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.85s" fill="freeze" />
+  </text>
+  <text x="0" y="1427" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    artificial neural networks and biological systems.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="12.00s" fill="freeze" />
+  </text>
+  <text x="0" y="1463" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    3. AI Education &amp; DevRel: Systematizing Deep Learning
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="12.45s" fill="freeze" />
+  </text>
+  <text x="0" y="1487" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    knowledge and creating hands-on engineering courses on
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="12.60s" fill="freeze" />
+  </text>
+  <text x="0" y="1511" font-size="16px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    building neural networks from scratch.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="12.75s" fill="freeze" />
+  </text>
+</svg>
 
 ### Open Source & Materials
 * GitHub profile and ML/DS pet projects: [https://github.com/grandadvance](https://github.com/grandadvance)
