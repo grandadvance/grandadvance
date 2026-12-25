@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="1566" viewBox="0 0 380 1566">
+  <style>
+    text {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      white-space: pre;
+    }
+    @media (prefers-color-scheme: light) {
+      text { fill: #1f2328 !important; }
+    }
+  </style>
+  
+  <text x="0" y="28" font-size="17px" fill="#58a6ff" font-weight="bold" opacity="0">
+    Mathematician, R&amp;D Engineer &amp;
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.00s" fill="freeze" />
+  </text>
+  <text x="0" y="52" font-size="17px" fill="#58a6ff" font-weight="bold" opacity="0">
+    ML Researcher
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.15s" fill="freeze" />
+  </text>
+  <text x="0" y="88" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Engineer with a strong background in radio
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.60s" fill="freeze" />
+  </text>
+  <text x="0" y="107" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    engineering and applied mathematics,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.75s" fill="freeze" />
+  </text>
+  <text x="0" y="126" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    backed by hands-on experience in
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.90s" fill="freeze" />
+  </text>
+  <text x="0" y="145" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    quantitative analysis (Quant), low-level
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.05s" fill="freeze" />
+  </text>
+  <text x="0" y="164" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    programming (C/C++), and end-to-end
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.20s" fill="freeze" />
+  </text>
+  <text x="0" y="183" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    product management.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.35s" fill="freeze" />
+  </text>
+  <text x="0" y="212" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Transitioning from EdTech entrepreneurship
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.80s" fill="freeze" />
+  </text>
+  <text x="0" y="231" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    into Deep Learning and Neural Networks to
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.95s" fill="freeze" />
+  </text>
+  <text x="0" y="250" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    apply rigorous mathematical modeling and
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.10s" fill="freeze" />
+  </text>
+  <text x="0" y="269" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    systems engineering to building, training,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.25s" fill="freeze" />
+  </text>
+  <text x="0" y="288" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    and optimizing AI models.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.40s" fill="freeze" />
+  </text>
+  <text x="0" y="329" font-size="15px" fill="#79c0ff" font-weight="bold" opacity="0">
+    🛠 Technical &amp; Mathematical Stack
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.85s" fill="freeze" />
+  </text>
+  <text x="0" y="359" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Mathematics &amp; Physics: Linear Algebra,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.30s" fill="freeze" />
+  </text>
+  <text x="0" y="378" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Calculus, Probability Theory, Mathematical
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.45s" fill="freeze" />
+  </text>
+  <text x="0" y="397" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Statistics, Stochastic Processes,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.60s" fill="freeze" />
+  </text>
+  <text x="0" y="416" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Differential Equations, Physics.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.75s" fill="freeze" />
+  </text>
+  <text x="0" y="445" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Programming Languages: Python (data
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.20s" fill="freeze" />
+  </text>
+  <text x="0" y="464" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    analysis, numerical methods, ML stack),
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.35s" fill="freeze" />
+  </text>
+  <text x="0" y="483" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    C/C++ (performance optimization,
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.50s" fill="freeze" />
+  </text>
+  <text x="0" y="502" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    hardware-level programming).
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.65s" fill="freeze" />
+  </text>
+  <text x="0" y="531" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Engineering &amp; Hardware: Digital Signal
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.10s" fill="freeze" />
+  </text>
+  <text x="0" y="550" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Processing (DSP), RF &amp; transceiver systems
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.25s" fill="freeze" />
+  </text>
+  <text x="0" y="569" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    design.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.40s" fill="freeze" />
+  </text>
+  <text x="0" y="610" font-size="15px" fill="#79c0ff" font-weight="bold" opacity="0">
+    💻 Engineering &amp; R&amp;D Experience
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.85s" fill="freeze" />
+  </text>
+  <text x="0" y="640" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Quantitative Analysis &amp; Algorithmic
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.30s" fill="freeze" />
+  </text>
+  <text x="0" y="659" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Trading (2020–2021): Derivatives market
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.45s" fill="freeze" />
+  </text>
+  <text x="0" y="678" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    research and options data analysis. Built
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.60s" fill="freeze" />
+  </text>
+  <text x="0" y="697" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    an algorithmic system based on the
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.75s" fill="freeze" />
+  </text>
+  <text x="0" y="716" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Black-Scholes model (32% annual return).
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="6.90s" fill="freeze" />
+  </text>
+  <text x="0" y="745" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Hardware &amp; Embedded R&amp;D (2015–2017):
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.35s" fill="freeze" />
+  </text>
+  <text x="0" y="764" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Designed, engineered, and prototyped a
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.50s" fill="freeze" />
+  </text>
+  <text x="0" y="783" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    custom RF transceiver module for Unmanned
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.65s" fill="freeze" />
+  </text>
+  <text x="0" y="802" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Aerial Vehicles (UAVs) from scratch.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.80s" fill="freeze" />
+  </text>
+  <text x="0" y="831" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Academic Foundation: Three honors
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="8.25s" fill="freeze" />
+  </text>
+  <text x="0" y="850" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    degrees (Summa Cum Laude) in Radio
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="8.40s" fill="freeze" />
+  </text>
+  <text x="0" y="869" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Engineering and Pedagogy.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="8.55s" fill="freeze" />
+  </text>
+  <text x="0" y="910" font-size="15px" fill="#79c0ff" font-weight="bold" opacity="0">
+    🚀 Product &amp; Entrepreneurial
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.00s" fill="freeze" />
+  </text>
+  <text x="0" y="932" font-size="15px" fill="#79c0ff" font-weight="bold" opacity="0">
+    Background (EdTech)
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.15s" fill="freeze" />
+  </text>
+  <text x="0" y="962" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Founder &amp; Product Marketing Manager
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.60s" fill="freeze" />
+  </text>
+  <text x="0" y="981" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    (2023–2026): Built and scaled a full-cycle
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.75s" fill="freeze" />
+  </text>
+  <text x="0" y="1000" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    educational startup—spanning curriculum
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="9.90s" fill="freeze" />
+  </text>
+  <text x="0" y="1019" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    R&amp;D, content production, GTM strategy, and
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.05s" fill="freeze" />
+  </text>
+  <text x="0" y="1038" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    funnel analytics.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.20s" fill="freeze" />
+  </text>
+  <text x="0" y="1067" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Key Metrics: Grew revenue by 60%
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.65s" fill="freeze" />
+  </text>
+  <text x="0" y="1086" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    (2024–2025), automated 4 end-to-end sales
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.80s" fill="freeze" />
+  </text>
+  <text x="0" y="1105" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    funnels, and authored 7 applied courses in
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="10.95s" fill="freeze" />
+  </text>
+  <text x="0" y="1124" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Math, Statistics, Python, and C/C++.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.10s" fill="freeze" />
+  </text>
+  <text x="0" y="1153" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    • Teaching Expertise (17 Years):
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.55s" fill="freeze" />
+  </text>
+  <text x="0" y="1172" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Proprietary cognitive-linguistic
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.70s" fill="freeze" />
+  </text>
+  <text x="0" y="1191" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    methodology for deconstructing complex
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="11.85s" fill="freeze" />
+  </text>
+  <text x="0" y="1210" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    abstractions; mentored 800+ students (300+
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="12.00s" fill="freeze" />
+  </text>
+  <text x="0" y="1229" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    1-on-1, 500+ on Stepik.org).
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="12.15s" fill="freeze" />
+  </text>
+  <text x="0" y="1270" font-size="15px" fill="#79c0ff" font-weight="bold" opacity="0">
+    🎯 Focus Areas in AI &amp; Deep Learning
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="12.60s" fill="freeze" />
+  </text>
+  <text x="0" y="1300" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    1. Neural Network Architectures &amp;
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="13.05s" fill="freeze" />
+  </text>
+  <text x="0" y="1319" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Optimization: Mathematical foundations of
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="13.20s" fill="freeze" />
+  </text>
+  <text x="0" y="1338" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Deep Learning, training dynamics, and
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="13.35s" fill="freeze" />
+  </text>
+  <text x="0" y="1357" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    low-level model deployment.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="13.50s" fill="freeze" />
+  </text>
+  <text x="0" y="1386" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    2. Brain-Computer Interfaces &amp; Cybernetics
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="13.95s" fill="freeze" />
+  </text>
+  <text x="0" y="1405" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    (BCI): Neural signal processing and
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="14.10s" fill="freeze" />
+  </text>
+  <text x="0" y="1424" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    cybernetic integration between artificial
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="14.25s" fill="freeze" />
+  </text>
+  <text x="0" y="1443" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    neural networks and biological systems.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="14.40s" fill="freeze" />
+  </text>
+  <text x="0" y="1472" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    3. AI Education &amp; DevRel: Systematizing
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="14.85s" fill="freeze" />
+  </text>
+  <text x="0" y="1491" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    Deep Learning knowledge and creating
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="15.00s" fill="freeze" />
+  </text>
+  <text x="0" y="1510" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    hands-on engineering courses on building
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="15.15s" fill="freeze" />
+  </text>
+  <text x="0" y="1529" font-size="13px" fill="#c9d1d9" font-weight="normal" opacity="0">
+    neural networks from scratch.
+    <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="15.30s" fill="freeze" />
+  </text>
+</svg>
