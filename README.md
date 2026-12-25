@@ -1,4 +1,4 @@
-<img src="profile.svg?v=2" alt="Profile Info" width="100%">
+![Profile Info](profile.svg)
 
 ### Open Source & Materials
 * GitHub profile and ML/DS pet projects: [https://github.com/grandadvance](https://github.com/grandadvance)
